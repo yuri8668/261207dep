@@ -59,7 +59,7 @@ def test_report_counts_condition_by_letter(tmp_path):
     r = report(scan(tmp_path))
     assert r.loc["A", "normal"] == 2 and r.loc["A", "dark"] == 0
     assert list(r.columns) == ["normal", "dark", "complex_bg", "position"]
-    assert len(r) == 24
+    assert len(r) == 6
 
 
 def test_scan_rejects_misplaced_or_unknown_files(tmp_path):

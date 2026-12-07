@@ -2,7 +2,7 @@
 
 구조: data/custom_test/{condition}/{LETTER}/{person}_{n}[_L].{jpg,jpeg,png,heic}
 - condition: normal, dark, complex_bg, position (config.CONDITIONS)
-- LETTER: config.TARGET_CLASSES (대문자, J·Z 제외)
+- LETTER: config.TARGET_CLASSES (대문자 6개: A B C L V Y)
 폴더 이름이 틀리면 조용히 건너뛰지 않고 ValueError로 모두 알린다.
 
 python -m signlight.custom_test check

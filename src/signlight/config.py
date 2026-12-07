@@ -21,12 +21,13 @@ FIGURES_DIR = ROOT / "reports" / "figures"
 
 KAGGLE_DATASET = "grassknoted/asl-alphabet"
 
-# 실험 대상: 정적 손 모양 알파벳 24개
-# - J, Z: 움직임이 필요해 정지 이미지로 판별 불가 → 제외
+# 실험 대상: 기획안의 6개 알파벳 (A, B, C, L, V, Y)
+# - 한때 J·Z를 뺀 24개로 넓혀 돌렸으나(archive_24class/) 6개로 되돌렸다
+# - J, Z: 움직임이 필요해 정지 이미지로 판별 불가
 # - del, nothing, space: 알파벳이 아님 (nothing은 손이 없어 MediaPipe 검출 불가) → 제외
 # 순서 = 라벨 인덱스 (혼동행렬 축, 모델 출력 순서)
 EXCLUDED_LETTERS = {"J", "Z"}
-TARGET_CLASSES = [c for c in "ABCDEFGHIJKLMNOPQRSTUVWXYZ" if c not in EXCLUDED_LETTERS]
+TARGET_CLASSES = list("ABCLVY")  # 기획안의 6개 (24개 실험 결과는 archive_24class/)
 
 IMAGE_SIZE = 200  # 원본 이미지 크기 (200x200)
 CNN_SIZE = 128  # CNN 입력 크기

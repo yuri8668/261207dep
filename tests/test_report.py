@@ -40,11 +40,11 @@ def test_main_writes_tables_and_figures(tmp_path, monkeypatch):
     for name in ("PREDS_DIR", "RESULTS_DIR", "FIGURES_DIR"):
         monkeypatch.setattr(C, name, tmp_path / name)
     rng = np.random.default_rng(0)
-    y = np.repeat(np.arange(24), 5)
+    y = np.repeat(np.arange(len(C.TARGET_CLASSES)), 5)
     for cond in C.SYNTH_CONDITIONS:
         save_preds("rf_geom", "synth", cond, y, np.where(rng.random(len(y)) < 0.8, y, -1))
         for s in C.CNN_SEEDS:
-            save_preds("cnn_plain", "synth", cond, y, np.where(rng.random(len(y)) < 0.6, y, (y + 1) % 24), seed=s)
+            save_preds("cnn_plain", "synth", cond, y, np.where(rng.random(len(y)) < 0.6, y, (y + 1) % len(C.TARGET_CLASSES)), seed=s)
     R.main()
     s = pd.read_csv(C.RESULTS_DIR / "summary.csv")
     assert {"rf_geom", "cnn_plain"} == set(s["model"])

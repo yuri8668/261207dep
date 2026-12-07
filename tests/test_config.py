@@ -1,10 +1,10 @@
 import importlib
 
 
-def test_target_classes_are_24_static_letters():
+def test_target_classes_are_the_6_proposal_letters():
     from signlight import config as C
 
-    assert len(C.TARGET_CLASSES) == 24
+    assert C.TARGET_CLASSES == list("ABCLVY")
     assert "J" not in C.TARGET_CLASSES and "Z" not in C.TARGET_CLASSES
     assert C.TARGET_CLASSES == sorted(C.TARGET_CLASSES)
 

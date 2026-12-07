@@ -5,84 +5,84 @@
    "min_samples_leaf": 1
   },
   "val_scores_detected": [
-   0.9517058446903869,
-   0.9495106558126772,
-   0.9512485136741974,
-   0.9495106558126772
+   0.9867503486750349,
+   0.9829149232914923,
+   0.9867503486750349,
+   0.9829149232914923
   ],
-  "kaggle_val": 0.7272155437517472,
-  "kaggle_test": 0.754054623323738,
-  "synth_clean": 0.7166666666666667,
-  "synth_dark_0.5": 0.19333333333333333,
-  "synth_dark_0.25": 0.04708333333333333,
-  "synth_clutter": 0.42083333333333334,
-  "synth_shift": 0.5341666666666667,
-  "synth_scale_small": 0.6866666666666666,
-  "synth_scale_large": 0.44958333333333333,
-  "sec": 54
+  "kaggle_val": 0.7686040195545899,
+  "kaggle_test": 0.8870539663815984,
+  "synth_clean": 0.8616666666666667,
+  "synth_dark_0.5": 0.39666666666666667,
+  "synth_dark_0.25": 0.08,
+  "synth_clutter": 0.5716666666666667,
+  "synth_shift": 0.6933333333333334,
+  "synth_scale_small": 0.845,
+  "synth_scale_large": 0.645,
+  "sec": 9
  },
  "dt_geom": {
   "best": {
-   "max_depth": 20
+   "max_depth": 10
   },
   "val_scores_detected": [
-   0.9065215402908625,
-   0.8920698801792738,
-   0.9091740601847618
+   0.9689679218967922,
+   0.9787308228730823,
+   0.9689679218967922
   ],
-  "kaggle_val": 0.6947162426614482,
-  "kaggle_test": 0.7161412623744997,
-  "synth_clean": 0.6804166666666667,
-  "synth_dark_0.5": 0.17166666666666666,
-  "synth_dark_0.25": 0.0325,
-  "synth_clutter": 0.38,
-  "synth_shift": 0.4825,
-  "synth_scale_small": 0.6475,
-  "synth_scale_large": 0.415,
-  "sec": 25
+  "kaggle_val": 0.7623574144486692,
+  "kaggle_test": 0.8782070185785904,
+  "synth_clean": 0.855,
+  "synth_dark_0.5": 0.3616666666666667,
+  "synth_dark_0.25": 0.06333333333333334,
+  "synth_clutter": 0.5166666666666667,
+  "synth_shift": 0.6433333333333333,
+  "synth_scale_small": 0.8233333333333334,
+  "synth_scale_large": 0.6133333333333333,
+  "sec": 4
  },
  "rf_norm": {
+  "best": {
+   "max_depth": null,
+   "min_samples_leaf": 3
+  },
+  "val_scores_detected": [
+   0.9829149232914923,
+   0.9860529986052998,
+   0.9829149232914923,
+   0.9860529986052998
+  ],
+  "kaggle_val": 0.7680608365019012,
+  "kaggle_test": 0.8879386611618991,
+  "synth_clean": 0.8666666666666667,
+  "synth_dark_0.5": 0.3883333333333333,
+  "synth_dark_0.25": 0.09,
+  "synth_clutter": 0.6016666666666667,
+  "synth_shift": 0.7016666666666667,
+  "synth_scale_small": 0.8466666666666667,
+  "synth_scale_large": 0.6583333333333333,
+  "sec": 5
+ },
+ "rf_geom_nocanon": {
   "best": {
    "max_depth": null,
    "min_samples_leaf": 1
   },
   "val_scores_detected": [
-   0.9106375194365682,
-   0.9035946217872496,
-   0.9086252629653343,
-   0.9027714259581084
+   0.9919804741980475,
+   0.9916317991631799,
+   0.9919804741980475,
+   0.9916317991631799
   ],
-  "kaggle_val": 0.6958344981828348,
-  "kaggle_test": 0.7228112055044583,
-  "synth_clean": 0.6916666666666667,
-  "synth_dark_0.5": 0.18541666666666667,
-  "synth_dark_0.25": 0.04875,
-  "synth_clutter": 0.40541666666666665,
-  "synth_shift": 0.5066666666666667,
-  "synth_scale_small": 0.6575,
-  "synth_scale_large": 0.43625,
-  "sec": 25
- },
- "rf_geom_nocanon": {
-  "best": {
-   "max_depth": 20,
-   "min_samples_leaf": 1
-  },
-  "val_scores_detected": [
-   0.9572852830878991,
-   0.9540839659745723,
-   0.9574682154943748,
-   0.9546327631939998
-  ],
-  "kaggle_val": 0.7316186748672071,
-  "kaggle_test": 0.7514568559994383,
-  "synth_clean": 0.7179166666666666,
-  "synth_dark_0.5": 0.19583333333333333,
-  "synth_dark_0.25": 0.04791666666666667,
-  "synth_clutter": 0.42333333333333334,
-  "synth_shift": 0.5325,
-  "synth_scale_small": 0.68375,
-  "synth_scale_large": 0.4479166666666667,
-  "sec": 54
+  "kaggle_val": 0.7726778924497556,
+  "kaggle_test": 0.8867590681214981,
+  "synth_clean": 0.8616666666666667,
+  "synth_dark_0.5": 0.3983333333333333,
+  "synth_dark_0.25": 0.085,
+  "synth_clutter": 0.5833333333333334,
+  "synth_shift": 0.7016666666666667,
+  "synth_scale_small": 0.8433333333333334,
+  "synth_scale_large": 0.645,
+  "sec": 9
  }
 }
