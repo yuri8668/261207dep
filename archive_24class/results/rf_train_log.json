@@ -1,0 +1,88 @@
+{
+ "rf_geom": {
+  "best": {
+   "max_depth": null,
+   "min_samples_leaf": 1
+  },
+  "val_scores_detected": [
+   0.9514314460806732,
+   0.9476813317479191,
+   0.9506997164547699,
+   0.9473154669349675
+  ],
+  "kaggle_val": 0.7270058708414873,
+  "kaggle_test": 0.7544056729621569,
+  "synth_clean": 0.72,
+  "synth_dark_0.5": 0.19625,
+  "synth_dark_0.25": 0.0475,
+  "synth_clutter": 0.42083333333333334,
+  "synth_shift": 0.5341666666666667,
+  "synth_scale_small": 0.6858333333333333,
+  "synth_scale_large": 0.44875,
+  "sec": 90
+ },
+ "dt_geom": {
+  "best": {
+   "max_depth": 20
+  },
+  "val_scores_detected": [
+   0.9037775541937254,
+   0.89179548156956,
+   0.9078020671361932
+  ],
+  "kaggle_val": 0.6936678781101482,
+  "kaggle_test": 0.7223899459383557,
+  "synth_clean": 0.6879166666666666,
+  "synth_dark_0.5": 0.17458333333333334,
+  "synth_dark_0.25": 0.035416666666666666,
+  "synth_clutter": 0.38416666666666666,
+  "synth_shift": 0.49083333333333334,
+  "synth_scale_small": 0.6516666666666666,
+  "synth_scale_large": 0.4191666666666667,
+  "sec": 49
+ },
+ "rf_norm": {
+  "best": {
+   "max_depth": null,
+   "min_samples_leaf": 1
+  },
+  "val_scores_detected": [
+   0.9076191347297173,
+   0.9023140949419189,
+   0.9072532699167658,
+   0.9036860879904876
+  ],
+  "kaggle_val": 0.6935280961699748,
+  "kaggle_test": 0.7229516253598259,
+  "synth_clean": 0.69125,
+  "synth_dark_0.5": 0.18208333333333335,
+  "synth_dark_0.25": 0.04875,
+  "synth_clutter": 0.405,
+  "synth_shift": 0.5070833333333333,
+  "synth_scale_small": 0.6604166666666667,
+  "synth_scale_large": 0.4354166666666667,
+  "sec": 42
+ },
+ "rf_geom_nocanon": {
+  "best": {
+   "max_depth": null,
+   "min_samples_leaf": 1
+  },
+  "val_scores_detected": [
+   0.9573767492911369,
+   0.9549071618037135,
+   0.9567364858684716,
+   0.9550900942101893
+  ],
+  "kaggle_val": 0.7315487838971205,
+  "kaggle_test": 0.7525100049146949,
+  "synth_clean": 0.72,
+  "synth_dark_0.5": 0.19583333333333333,
+  "synth_dark_0.25": 0.049166666666666664,
+  "synth_clutter": 0.4225,
+  "synth_shift": 0.53375,
+  "synth_scale_small": 0.6841666666666667,
+  "synth_scale_large": 0.44958333333333333,
+  "sec": 87
+ }
+}
